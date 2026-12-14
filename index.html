@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZenDuck — Privacy Policy / Informativa sulla Privacy</title>
+  <style>
+    :root {
+      --bg: #f4f9fe;
+      --card: rgba(255, 255, 255, 0.88);
+      --border: rgba(148, 163, 184, 0.35);
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: linear-gradient(180deg, #cbe9ff 0%, #eaf6ff 38%, #f8fcff 100%);
+      color: var(--ink);
+      line-height: 1.65;
+      min-height: 100vh;
+      padding: 32px 16px 56px;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+    }
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .badge {
+      width: 48px; height: 48px; border-radius: 14px;
+      background: linear-gradient(135deg, #bae6fd, #0284c7);
+      display: grid; place-items: center; font-size: 26px;
+    }
+    h1 { margin: 0; font-size: 1.55rem; }
+    .sub { color: var(--muted); font-size: 0.9rem; margin: 2px 0 0; }
+    .lang-toggle { display: flex; gap: 6px; }
+    .lang-toggle button {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-toggle button.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .pill {
+      display: inline-block;
+      background: rgba(2, 132, 199, 0.12);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 1.12rem; margin: 24px 0 8px; color: var(--ink); }
+    p, li { color: #334155; font-size: 0.96rem; }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); }
+    .hidden { display: none; }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="top">
+      <div class="brand">
+        <div class="badge">🐥</div>
+        <div>
+          <h1>ZenDuck: Cozy Physics &amp; Math</h1>
+          <p class="sub">Package: <code>com.zenduck.physicslab</code></p>
+        </div>
+      </div>
+      <div class="lang-toggle">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-it" onclick="setLang('it')">Italiano</button>
+      </div>
+    </div>
+
+    <!-- ENGLISH SECTION -->
+    <section id="sec-en">
+      <div class="pill">100% Offline · Zero Data Collected · No Tracking</div>
+      <p><strong>Effective Date:</strong> December 14, 2026</p>
+      <p>
+        Thank you for exploring physics and mathematics with <strong>ZenDuck: Cozy Physics &amp; Math</strong>
+        ("ZenDuck", "the App"), developed by <strong>Luigi De Palma</strong>. Your privacy is deeply respected.
+        ZenDuck is designed as a calm, 100% offline educational playground.
+      </p>
+
+      <h2>1. Data We Collect</h2>
+      <p><strong>We do not collect, store, share, or sell any personal data.</strong></p>
+      <ul>
+        <li>No account registration or login is required.</li>
+        <li>No personal identifiers, location data, contacts, photos, or microphone audio are accessed.</li>
+        <li>No third-party analytics, crash-reporting trackers, or advertising SDKs are included in ZenDuck v1.0.</li>
+        <li>The App does not request the <code>INTERNET</code> permission and functions completely offline.</li>
+      </ul>
+
+      <h2>2. Local Device Storage</h2>
+      <p>
+        ZenDuck saves your in-app preferences (such as language, sky atmosphere, audio volume, graphics quality,
+        and collected Field Journal discovery postcards) strictly locally on your device using Android
+        <code>SharedPreferences</code>. This data never leaves your device and is automatically deleted if you
+        clear the App's data or uninstall ZenDuck.
+      </p>
+
+      <h2>3. Device Motion Sensors (Optional Gyroscope / Accelerometer)</h2>
+      <p>
+        When you optionally toggle the in-app <strong>Gyroscope</strong> feature ON, ZenDuck reads your device's
+        tilt/acceleration sensor solely in real-time memory to move simulated water, pendulums, or marbles.
+        Sensor values are never recorded, stored, or transmitted anywhere, and sensor access stops immediately
+        when you toggle Gyroscope OFF or leave the App.
+      </p>
+
+      <h2>4. Children's Privacy</h2>
+      <p>
+        ZenDuck is suitable for learners of all ages. Because the App collects zero personal information and
+        operates fully offline, it does not knowingly collect data from children under 13 (or under 16 in the EEA).
+      </p>
+
+      <h2>5. Changes to This Policy</h2>
+      <p>
+        If future versions of ZenDuck introduce optional online features or privacy-respecting monetization, this
+        Privacy Policy will be updated transparently before any such change takes effect, with the revised effective
+        date displayed above.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        For any privacy questions or requests, please contact the developer at:
+        <a href="mailto:luigidepalma99@gmail.com">luigidepalma99@gmail.com</a>.
+      </p>
+    </section>
+
+    <!-- ITALIAN SECTION -->
+    <section id="sec-it" class="hidden">
+      <div class="pill">100% Offline · Zero Dati Raccolti · Nessun Tracciamento</div>
+      <p><strong>Data di entrata in vigore:</strong> 14 Dicembre 2026</p>
+      <p>
+        Grazie per aver scelto di esplorare la fisica e la matematica con <strong>ZenDuck: Cozy Physics &amp; Math</strong>
+        ("ZenDuck", "l'App"), sviluppata da <strong>Luigi De Palma</strong>. La tua privacy è rispettata in modo assoluto:
+        ZenDuck è progettata come un laboratorio educativo sereno e completamente offline.
+      </p>
+
+      <h2>1. Dati Raccolti</h2>
+      <p><strong>Non raccogliamo, memorizziamo, condividiamo né vendiamo alcun dato personale.</strong></p>
+      <ul>
+        <li>Non è richiesta alcuna registrazione o accesso account.</li>
+        <li>L'App non accede a posizione GPS, contatti, fotocamera, microfono o file personali.</li>
+        <li>ZenDuck v1.0 non integra SDK di tracciamento, analytics di terze parti o pubblicità.</li>
+        <li>L'App non richiede il permesso <code>INTERNET</code> e funziona integralmente offline.</li>
+      </ul>
+
+      <h2>2. Archiviazione Locale sul Dispositivo</h2>
+      <p>
+        ZenDuck salva esclusivamente in locale sul tuo dispositivo (tramite Android <code>SharedPreferences</code>) le tue
+        preferenze (lingua, cielo, volume effetti, qualità grafica GPU e cartoline sbloccate nel Taccuino delle Scoperte).
+        Tali dati non lasciano mai il tuo dispositivo e vengono eliminati automaticamente disinstallando l'App.
+      </p>
+
+      <h2>3. Sensori di Movimento (Giroscopio / Accelerometro Opzionali)</h2>
+      <p>
+        Solo quando attivi volontariamente il toggle <strong>Giroscopio</strong>, ZenDuck legge in tempo reale
+        l'inclinazione del telefono in memoria per inclinare l'acqua, i pendoli o le perline simulate. I dati dei sensori
+        non vengono mai salvati né trasmessi, e la lettura si interrompe immediatamente quando disattivi il toggle o chiudi l'App.
+      </p>
+
+      <h2>4. Privacy dei Minori</h2>
+      <p>
+        ZenDuck è adatta a studenti e curiosi di tutte le età. Non raccogliendo alcun dato personale e operando
+        interamente offline, l'App non raccoglie consapevolmente dati di minori.
+      </p>
+
+      <h2>5. Modifiche a Questa Informativa</h2>
+      <p>
+        Qualora versioni future introducessero funzionalità opzionali online, questa informativa verrà aggiornata in modo
+        trasparente prima del rilascio, indicando la nuova data di aggiornamento.
+      </p>
+
+      <h2>6. Contatti</h2>
+      <p>
+        Per qualsiasi domanda o chiarimento sulla privacy puoi scrivere allo sviluppatore all'indirizzo:
+        <a href="mailto:luigidepalma99@gmail.com">luigidepalma99@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer>
+      © 2026 Luigi De Palma · ZenDuck: Cozy Physics &amp; Math
+    </footer>
+  </main>
+  <script>
+    function setLang(lang) {
+      document.getElementById('sec-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('sec-it').classList.toggle('hidden', lang !== 'it');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-it').classList.toggle('active', lang === 'it');
+      document.documentElement.lang = lang;
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('it')) setLang('it');
+  </script>
+</body>
+</html>
